@@ -277,8 +277,7 @@ class Blockchain:
 ```
 
 
-Alright, we're almost there. The combined code till now is available [here](https://github.com/satwikkansal/ibm_blockchain/blob/3d252de03586ebb96acb689842ca2d451c0eec47/node_server.py).
-
+Alright, we're almost there. 
 
 ### Interacting with the network
 
@@ -396,7 +395,7 @@ def consensus():
     return False
 ```
 
-And now finally, we'd like to develop a way for any node to announce to the network that it has mined a block so that everyone can update their blockchain and move on to mine other transactions. Other nodes can simply verify the proof of work and add it to theie respective chains.
+And now finally, we'd like to develop a way for any node to announce to the network that it has mined a block so that everyone can update their blockchain and move on to mine other transactions. Other nodes can simply verify the proof of work and add it to their respective chains.
 
 ```py
 # endpoint to add a block mined by someone else to the node's chain.
