@@ -8,9 +8,9 @@ Team Members -
 
 Maseerah Muradabadi (Class ID -23)
 
-Ahmed Ziya
+Ahmed Ziya (Class ID 30)
 
-Vamsi Draksharam
+Vamsi Draksharam (Class ID 14)
 
 The entire code for this Blockchain web app can be found [here](https://github.com/Maseerah-Muradabadi/Hackathon-Fall-2019/tree/master/python_blockchain_app)
 
