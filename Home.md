@@ -1,7 +1,15 @@
 Welcome to the Hackathon-Fall-2019 wiki!
+
+
 Use Case - IBM Blockchain
-Team - Maseerah Muradabadi (Class ID -23)
+
+
+Team Members -
+
+Maseerah Muradabadi (Class ID -23)
+
 Ahmed Ziya
+
 Vamsi Draksharam
 
 Back in 2008, a whitepaper titled [Bitcoin: A Peer-to-peer electronic cash system](https://bitcoin.org/bitcoin.pdf) was released by an individual (or maybe a group) named Satoshi Nakamoto. It combined cryptographic techniques and peer-to-peer network in a way that there was no need to trust a centralized authority (like banks) to make payments from one person to another person. Bitcoin was born. Apart from Bitcoin, this paper introduced a distributed system of storing data (now popularly known as "blockchain") which had much wider applications than just payments. Since then, there has been a lot of limelight in this field. The blockchain is the underlying technology behind fully-digital cryptocurrencies like Bitcoin and distributed computing technologies like Ethereum.
