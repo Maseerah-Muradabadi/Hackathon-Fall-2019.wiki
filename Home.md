@@ -12,6 +12,8 @@ Ahmed Ziya
 
 Vamsi Draksharam
 
+The entire code for this Blockchain web app can be found [here](https://github.com/Maseerah-Muradabadi/Hackathon-Fall-2019/tree/master/python_blockchain_app)
+
 Back in 2008, a whitepaper titled [Bitcoin: A Peer-to-peer electronic cash system](https://bitcoin.org/bitcoin.pdf) was released by an individual (or maybe a group) named Satoshi Nakamoto. It combined cryptographic techniques and peer-to-peer network in a way that there was no need to trust a centralized authority (like banks) to make payments from one person to another person. Bitcoin was born. Apart from Bitcoin, this paper introduced a distributed system of storing data (now popularly known as "blockchain") which had much wider applications than just payments. Since then, there has been a lot of limelight in this field. The blockchain is the underlying technology behind fully-digital cryptocurrencies like Bitcoin and distributed computing technologies like Ethereum.
 
 In this article, we'll be understanding what exactly a blockchain is. And can there be a better way to understand something than actually implementing it? So we'll be implementing a blockchain from scratch and build a simple application that leverages it. We'll be using Python as the programming language since it's an easier language to understand and follow along.
